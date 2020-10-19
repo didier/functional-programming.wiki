@@ -1,3 +1,3 @@
 # Week 1
-1. [Home](https://github.com/didiercatz/functional-programming/wiki/Home)
-2. [Insights](https://github.com/didiercatz/functional-programming/wiki/Insights)
+1. [Home](/Home)
+2. [Insights](/Insights)
