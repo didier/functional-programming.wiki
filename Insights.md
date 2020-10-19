@@ -1,2 +1,2 @@
-# Insights
+# ⟡ Insights
 This page documents any and all insights I've gathered from playing around and investigating the 'Open Data Parkeren' (Open Parking Data) datasets from the [RDW](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official&sortBy=relevance&utf8=%E2%9C%93)
