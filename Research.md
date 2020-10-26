@@ -1,6 +1,5 @@
 # Research Question
-As a parkin spot's cost grows, does its convenience increase?
----
+As a parking spot's cost grows, does its convenience increase?
 ---
 ### Interesting Variables
 - Opening Times,
