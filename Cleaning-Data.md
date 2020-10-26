@@ -6,17 +6,22 @@ In order to properly clean up the datasets from _Information Design_ using funct
 
 
 ### `replaceAll`
+> Replace all occurences of a substring (`replace`) within a string (`string`) with another value (`replaceBy`)
 ```js
-/**
- * 
- * @param {String} string String to replace parts of
- * @param {String} replace Part of string to replace
- * @param {String} replaceBy Part to replace with
- * @returns `String`
- */
 const replaceAll = (string, replace, replaceBy) => {
   const regex = new RegExp(replace, 'g')
   const newString = string.replace(regex, replaceBy)
+  return newString
+}
+```
+
+
+### `replaceByArray` (WIP)
+> Replace all occurences of multiple values within an array (`replaceArray`) within a string (`string`) with another value (`replaceBy`)
+```js
+const replaceByArray = (string, replaceArray, replaceBy) => { 
+  let newString = string
+  return replaceArray.forEach(item => replaceAll(string, item, replaceBy))
   return newString
 }
 ```
