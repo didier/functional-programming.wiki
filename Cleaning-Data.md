@@ -25,3 +25,11 @@ const replaceByArray = (string, replaceArray, replaceBy) => {
   return newString
 }
 ```
+
+### `capitalizeFirst`
+> Capitalizes the first letter of a string
+```js
+const capitalizeFirst = (string) => (
+  string.charAt(0).toUpperCase() + string.slice(1)
+)
+```
