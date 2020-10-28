@@ -9,5 +9,5 @@ As a parking spot's cost grows, does its convenience increase?
 - How long you can park
 
 ### Interesting questions
-- If it's cheap, how long can you park there for? 
+- If it's cheap, for how long can you park there?
 - Which electric charging spots charge the most per hour?
