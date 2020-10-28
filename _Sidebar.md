@@ -5,4 +5,6 @@
 
 # Week 2
 4. [Research](./Research)
-4. [Getting Started With D3](./Getting-Started-With-D3)
+
+# Week 3
+5. [Getting Started With D3](./Getting-Started-With-D3)
