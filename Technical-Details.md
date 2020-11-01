@@ -14,4 +14,7 @@ Parcel is a <q>Blazing fast, zero configuration web application bundler</q> (htt
 ## TypeScript — https://www.typescriptlang.org/
 > TypeScript is an open-source language which builds on JavaScript by adding static type definitions. Types provide a way to describe the shape of an object, providing better documentation, and allowing TypeScript to validate that your code is working correctly.
 
+## TailwindCSS — https://tailwindcss.com/
+> Tailwind CSS is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override.
 
+I'm currently using TailwindCSS to easily (and quickly) style the project's [README](https://catz-fp.netlify.app), though I'm not sure if I'll end up using it in the final deliverable.
