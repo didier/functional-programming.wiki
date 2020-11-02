@@ -28,4 +28,4 @@ In this project, I'll be aiming towards a clean and organised project setup. As 
 Ideally, I want to modify this structure so the `modules` folder is at the root of the `src` folder, and remove the js folder (apart from its contents) entirely.
 
 ## Tools
-This repository uses TypeScript and JSDoc to document and type-check the code. This is a conscious decision, as I want to keep my code as neat and as readable as possible.
+This repository uses TypeScript and JSDoc to document and type-check the code. This is a conscious decision, as I want to keep my code as neat and as readable as possible. I also want to challenge myself to learn TypeScript.
