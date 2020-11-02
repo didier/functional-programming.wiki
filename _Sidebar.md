@@ -9,3 +9,6 @@
 # Technical Concepts
 5. [Getting Started With D3](./Getting-Started-With-D3)
 6. [Technical Details](./Technical-Details)
+
+# Notes
+7. [Adventure Log](./Adventure-Log)
